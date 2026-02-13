@@ -1,0 +1,9 @@
+[package]
+name = "external-ip-gui"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = { version = "0.26", features = ["glow"] }
+egui = "0.26"
+reqwest = { version = "0.12", features = ["blocking", "rustls-tls"] }
